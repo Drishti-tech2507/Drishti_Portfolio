@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f7fa">
+  <meta name="description" content="Drishti Chopra, full-stack developer and cybersecurity learner at VIT Bhopal.">
+  <title>Drishti Chopra, developer and security learner</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <a class="brand" href="#home">Drishti Chopra</a>
+
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-small" href="Drishti_Chopra_24BCY10096.pdf" download>Resume</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+
+      <div class="hero-copy">
+        <h1>I build web products and test how they break</h1>
+
+        <p class="lead">
+          I'm Drishti, a Computer Science student at VIT Bhopal specializing in
+          Cybersecurity and Digital Forensics. I work across the stack, from
+          interfaces to backends, and look at how each part can be secured.
+        </p>
+
+        <div class="actions">
+          <a class="btn btn-primary" href="#projects">View projects</a>
+          <a class="btn btn-secondary" href="Drishti_Chopra_24BCY10096.pdf" download>Download resume</a>
+        </div>
+      </div>
+
+      <figure class="portrait">
+        <img src="Drishti_Image.jpg" alt="Portrait of Drishti Chopra" width="440" height="550" fetchpriority="high">
+        <figcaption class="status">
+          <i class="dot" aria-hidden="true"></i>
+          Open to internships
+        </figcaption>
+      </figure>
+
+    </div>
+  </section>
+
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container split">
+      <h2>About</h2>
+
+      <div class="stack">
+        <p class="large">
+          I'm a Computer Science Engineering student at VIT Bhopal University.
+          I like shaping interfaces, building the systems behind them and
+          understanding what it takes to keep them safe.
+        </p>
+
+        <div class="row-card">
+          <div>
+            <strong>VIT Bhopal University</strong>
+            <span>B.Tech, Computer Science Engineering, 2024 to 2028</span>
+          </div>
+          <b class="figure">8.70 CGPA</b>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="container">
+      <h2>Skills</h2>
+
+      <div class="skills-grid">
+
+        <div class="terminal" aria-label="Skills shown as a port scan">
+          <div class="terminal-bar">
+            <span>drishti@portfolio: ~</span>
+            <div class="terminal-filters" id="filters" role="group" aria-label="Filter skills"></div>
+          </div>
+
+          <div class="terminal-body">
+            <p class="cmd"><span>$</span> nmap -sV drishti.local</p>
+            <p class="status-line">Host profile loaded</p>
+            <div class="table-wrap">
+              <div class="table" id="out" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+
+        <dl class="skill-list">
+          <div>
+            <dt>Development</dt>
+            <dd>React.js, Next.js, Node.js, Express.js, MongoDB, Tailwind CSS</dd>
+          </div>
+          <div>
+            <dt>Cybersecurity</dt>
+            <dd>Nmap, Wireshark, Kali Linux, Splunk SIEM, network reconnaissance</dd>
+          </div>
+          <div>
+            <dt>Programming</dt>
+            <dd>Java, Python, C++, JavaScript</dd>
+          </div>
+          <div>
+            <dt>Cloud and tools</dt>
+            <dd>AWS EC2, S3, KMS, API Gateway, CloudFormation, Git, GitHub, Figma</dd>
+          </div>
+        </dl>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- EXPERIENCE -->
+  <section class="section" id="experience">
+    <div class="container">
+      <h2>Experience</h2>
+
+      <div class="timeline">
+
+        <article class="timeline-item">
+          <p class="date">Mar 2026 to Apr 2026</p>
+          <div>
+            <h3>Cyber Intern</h3>
+            <p class="org">Red Users</p>
+            <p>Practised reconnaissance, vulnerability assessment and penetration-testing exercises in lab environments using Nmap, Wireshark and Kali Linux. Documented findings and recommended mitigations.</p>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <p class="date">Dec 2025 to present</p>
+          <div>
+            <h3>Developer Core Team</h3>
+            <p class="org">iOS Club, VITB</p>
+            <p>Developed a Flutter-based application for club events using Android Studio.</p>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <p class="date">Oct 2024 to present</p>
+          <div>
+            <h3>Design Core Team</h3>
+            <p class="org">CSI VITB</p>
+            <p>Designed banners, posters and standees for Sparks’24 and two online events with 80+ participants, plus recruitment and social media creatives using Canva and Figma.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="container">
+
+      <div class="heading-row">
+        <h2>Projects</h2>
+        <a class="text-link" href="https://github.com/Drishti-tech2507" target="_blank" rel="noreferrer">More on GitHub</a>
+      </div>
+
+      <div class="projects">
+
+        <article class="project">
+          <div class="glyph" aria-hidden="true">स</div>
+          <div class="project-body">
+            <div class="project-top">
+              <h3>Sarkar Saathi</h3>
+              <p class="meta"><span>Web platform</span><span>2026</span></p>
+            </div>
+            <p>AI-powered platform for government scheme discovery, eligibility checks and multilingual assistance.</p>
+            <ul class="tags">
+              <li>Next.js</li><li>MongoDB</li><li>Gemini API</li><li>JWT</li>
+            </ul>
+            <p class="project-links">
+              <a href="https://sarkar-saathi-6.onrender.com/" target="_blank" rel="noreferrer">Live site</a>
+              <a href="https://github.com/Drishti-tech2507/sarkar-saathi" target="_blank" rel="noreferrer">Source on GitHub</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="glyph" aria-hidden="true">P.</div>
+          <div class="project-body">
+            <div class="project-top">
+              <h3>PaperNest</h3>
+              <p class="meta"><span>Web platform</span><span>2026</span></p>
+            </div>
+            <p>A reading and research platform that brings books, papers and news together, with secure authentication and library management.</p>
+            <ul class="tags">
+              <li>React</li><li>Express</li><li>MongoDB</li><li>Nodemailer</li>
+            </ul>
+            <p class="project-links">
+              <a href="https://github.com/Drishti-tech2507/PaperNest" target="_blank" rel="noreferrer">Source on GitHub</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="glyph mono" aria-hidden="true">&gt;_</div>
+          <div class="project-body">
+            <div class="project-top">
+              <h3>Network Reconnaissance</h3>
+              <p class="meta"><span>Security</span><span>2026</span></p>
+            </div>
+            <p>Ethical network scanning in a lab setup to identify live hosts, open ports, services and potential vulnerabilities.</p>
+            <ul class="tags">
+              <li>Nmap</li><li>Kali Linux</li><li>Networking</li>
+            </ul>
+            <p class="project-links">
+              <a href="https://drishti-tech2507.github.io/network-reconnaissance-nmap/" target="_blank" rel="noreferrer">Live site</a>
+              <a href="https://github.com/Drishti-tech2507/network-reconnaissance-nmap" target="_blank" rel="noreferrer">Source on GitHub</a>
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ACHIEVEMENTS AND CERTIFICATIONS -->
+  <section class="section" id="achievements">
+    <div class="container two-col">
+
+      <div>
+        <h2>Achievements</h2>
+        <div class="list">
+          <div class="list-row">
+            <b class="figure">Top 45</b>
+            <span>teams, Smart India Hackathon</span>
+          </div>
+          <div class="list-row">
+            <b class="figure">Top 1,500</b>
+            <span>participants, BigCode Challenge</span>
+          </div>
+          <div class="list-row">
+            <b class="figure">Rank 211</b>
+            <span>global, Algoqueen</span>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h2>Certifications</h2>
+        <div class="list">
+          <div class="list-row stacked">
+            <b>AWS Cloud Practitioner Essentials</b>
+            <span>AWS Training, October 2026</span>
+          </div>
+          <div class="list-row stacked">
+            <b>ServiceNow Virtual Internship</b>
+            <span>ServiceNow University, AICTE and SmartBridge, May 2026</span>
+          </div>
+          <div class="list-row stacked">
+            <b>Cybersecurity Analyst Job Simulation</b>
+            <span>Tata Group (Forage), May 2026</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container split">
+
+      <div>
+        <h2>Open to internships and collaborations</h2>
+        <p class="large muted-copy">Software development and cybersecurity, especially problems where the two meet.</p>
+      </div>
+
+      <div class="stack">
+        <div class="list">
+          <a class="list-row link-row" href="mailto:drishtic250706@gmail.com">
+            <span>Email</span><b>drishtic250706@gmail.com</b>
+          </a>
+          <a class="list-row link-row" href="https://www.linkedin.com/in/drishti-chopra-658668313" target="_blank" rel="noreferrer">
+            <span>LinkedIn</span><b>drishti-chopra</b>
+          </a>
+          <a class="list-row link-row" href="https://github.com/Drishti-tech2507" target="_blank" rel="noreferrer">
+            <span>GitHub</span><b>Drishti-tech2507</b>
+          </a>
+        </div>
+        <div>
+          <a class="btn btn-primary" href="Drishti_Chopra_Resume.pdf" download>Download resume</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <span>© 2026 Drishti Chopra</span>
+    <a href="#home">Back to top</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
