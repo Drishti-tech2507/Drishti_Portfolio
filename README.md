@@ -2,7 +2,7 @@
 
 Personal portfolio website of **Drishti Chopra**, a Computer Science Engineering student at VIT Bhopal University specializing in Cybersecurity and Digital Forensics. The site presents my projects, experience, skills, certifications and achievements, with an interactive "port scan" terminal for browsing skills.
 
-**Live site:** https://drishti-chopra-portfolio.onrender.com/
+**Live site:** https://drishtichopraportfolio.vercel.app/
 
 ## Features
 
